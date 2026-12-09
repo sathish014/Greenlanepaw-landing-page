@@ -38,6 +38,18 @@ a{color:#047857;text-decoration:none}a:hover{color:#065f46}
 .chat-chips::-webkit-scrollbar{display:none}
 html{scroll-behavior:smooth}
 
+/* Responsive fixes for the longer copy */
+.nowrap{white-space:nowrap}
+@media (max-width:900px){.svc-paw-x,.cm-paw-x{display:none}}
+@media (max-width:520px){.svc{grid-template-columns:1fr!important}.svc-card{min-height:0!important}}
+@media (max-width:640px){
+  .ft>:first-child,.ft>:last-child{grid-column:1/-1;max-width:none!important}
+  .care-box{padding:28px 24px 240px!important}
+  .care-box-img{height:230px!important}
+  .cta-band{padding:36px 22px!important}
+  .cta-band .btn{white-space:nowrap}
+}
+
 /* Header nav: animated underline that follows the hovered link */
 .nav-link{position:relative;display:inline-flex;flex-direction:column;align-items:center;padding:10px 0;color:#374151;font-weight:500;transition:color .25s ease}
 .nav-link::before{content:attr(data-label);height:0;overflow:hidden;visibility:hidden;font-weight:600;pointer-events:none}
