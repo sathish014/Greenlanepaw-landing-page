@@ -174,7 +174,7 @@ export default function Page() {
     <LegalPage
       path="/privacy-policy"
       eyebrow="PRIVACY"
-      title={<>Privacy <span style={{ color: "#6ee7b7" }}>Policy</span></>}
+      title={<>Privacy <span style={{ color: "#d99a78" }}>Policy</span></>}
       intro="Your pet's health records are private and never sold. Here is exactly what we collect, why we need it, and how you stay in control."
       updated="7 December 2026"
       sections={sections}
