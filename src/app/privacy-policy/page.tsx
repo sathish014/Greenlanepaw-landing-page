@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import LegalPage, { COMPANY, Fill, type LegalSection } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = {
@@ -24,7 +23,7 @@ const sections: LegalSection[] = [
     id: "scope",
     title: "What This Policy Covers",
     content: (
-      <p>This policy applies to the GreenLane Paw website, app, Paw AI, bookings and the Pet Shop. Care Partners (vets, groomers, trainers and others) you book through us may also handle your data under their own policies when they provide their service. If you are in the European Union, our <Link href="/gdpr-compliance">GDPR Compliance</Link> page explains your additional rights.</p>
+      <p>This policy applies to the GreenLane Paw website, app, Paw AI, bookings and the Pet Shop. Care Partners (vets, groomers, trainers and others) you book through us may also handle your data under their own policies when they provide their service.</p>
     ),
   },
   {
