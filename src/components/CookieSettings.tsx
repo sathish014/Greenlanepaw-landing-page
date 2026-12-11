@@ -36,8 +36,8 @@ const ROWS = [
     id: "essential",
     title: "Essential Cookies",
     desc: "Necessary for the website to function properly.",
-    tint: "#d1fae5",
-    color: "#059669",
+    tint: "#dfe7db",
+    color: "#2f6b5a",
     icon: (
       <path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5zM9 12l2 2 4-4" />
     ),
@@ -46,16 +46,16 @@ const ROWS = [
     id: "analytics",
     title: "Analytics Cookies",
     desc: "Help us improve by tracking site usage.",
-    tint: "#dbeafe",
-    color: "#1d4ed8",
+    tint: "#e2ecea",
+    color: "#2e5e5e",
     icon: <path d="M21 12A9 9 0 1 1 12 3v9zM15 3.5A9 9 0 0 1 20.5 9H15z" />,
   },
   {
     id: "marketing",
     title: "Marketing Cookies",
     desc: "Used for personalized advertisements.",
-    tint: "#f3e8ff",
-    color: "#7e22ce",
+    tint: "#e8ede4",
+    color: "#4f6b4a",
     icon: (
       <>
         <circle cx="12" cy="12" r="9" />
@@ -93,7 +93,7 @@ function CookieDialog({ onClose, onSaved }: Omit<Props, "open">) {
   return (
     <div
       onClick={(e) => e.target === e.currentTarget && onClose()}
-      style={{ position: "fixed", inset: 0, zIndex: 120, background: "rgba(6,30,23,.55)", backdropFilter: "blur(6px)", display: "flex", alignItems: "center", justifyContent: "center", padding: "16px", animation: "fadeUp .3s ease both" }}
+      style={{ position: "fixed", inset: 0, zIndex: 120, background: "rgba(13,36,30,.55)", backdropFilter: "blur(6px)", display: "flex", alignItems: "center", justifyContent: "center", padding: "16px", animation: "fadeUp .3s ease both" }}
     >
       <div
         role="dialog"
@@ -107,12 +107,12 @@ function CookieDialog({ onClose, onSaved }: Omit<Props, "open">) {
             onClick={onClose}
             aria-label="Close cookie settings"
             className="cookie-close"
-            style={{ position: "absolute", right: "48px", top: "86px", width: "48px", height: "48px", borderRadius: "50%", border: 0, background: "#f1f5f9", color: "#64748b", display: "grid", placeItems: "center", cursor: "pointer" }}
+            style={{ position: "absolute", right: "48px", top: "86px", width: "48px", height: "48px", borderRadius: "50%", border: 0, background: "#efeadf", color: "#5f6862", display: "grid", placeItems: "center", cursor: "pointer" }}
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
           </button>
-          <h2 id="cookie-title" style={{ margin: 0, fontFamily: "var(--font-outfit), sans-serif", fontWeight: 700, fontSize: "30px", color: "#111827" }}>Cookie Settings</h2>
-          <p style={{ margin: "22px 0 0", fontSize: "19px", color: "#94a3b8" }}>Manage your privacy preferences</p>
+          <h2 id="cookie-title" style={{ margin: 0, fontFamily: "var(--font-outfit), sans-serif", fontWeight: 700, fontSize: "30px", color: "#343b37" }}>Cookie Settings</h2>
+          <p style={{ margin: "22px 0 0", fontSize: "19px", color: "#8e968f" }}>Manage your privacy preferences</p>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "24px", marginTop: "44px" }}>
             {ROWS.map((r) => {
@@ -122,16 +122,16 @@ function CookieDialog({ onClose, onSaved }: Omit<Props, "open">) {
                 <div
                   key={r.id}
                   className="cookie-row"
-                  style={{ display: "flex", gap: "24px", alignItems: "flex-start", padding: "20px 20px 26px", borderRadius: "28px", border: "1px solid #f1f5f9", background: !required && on ? "#f8fafc" : "#fff", transition: "background .25s, border-color .25s" }}
+                  style={{ display: "flex", gap: "24px", alignItems: "flex-start", padding: "20px 20px 26px", borderRadius: "28px", border: "1px solid #efeadf", background: !required && on ? "#faf7f1" : "#fff", transition: "background .25s, border-color .25s" }}
                 >
                   <span style={{ flex: "none", width: "48px", height: "48px", borderRadius: "14px", background: r.tint, color: r.color, display: "grid", placeItems: "center" }}>
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{r.icon}</svg>
                   </span>
                   <div style={{ flex: 1, minWidth: 0, paddingTop: "4px" }}>
                     <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px" }}>
-                      <h3 id={`ck-${r.id}`} style={{ margin: 0, fontSize: "20px", fontWeight: 700, color: "#111827" }}>{r.title}</h3>
+                      <h3 id={`ck-${r.id}`} style={{ margin: 0, fontSize: "20px", fontWeight: 700, color: "#343b37" }}>{r.title}</h3>
                       {required ? (
-                        <span style={{ fontSize: "13px", fontWeight: 800, letterSpacing: ".1em", color: "#cbd5e1" }}>REQUIRED</span>
+                        <span style={{ fontSize: "13px", fontWeight: 800, letterSpacing: ".1em", color: "#d6cfbf" }}>REQUIRED</span>
                       ) : (
                         <button
                           type="button"
@@ -140,13 +140,13 @@ function CookieDialog({ onClose, onSaved }: Omit<Props, "open">) {
                           aria-labelledby={`ck-${r.id}`}
                           onClick={() => setters[r.id](!on)}
                           className="cookie-switch"
-                          style={{ flex: "none", position: "relative", width: "52px", height: "30px", borderRadius: "999px", border: 0, padding: 0, background: on ? "#059669" : "#e2e8f0", cursor: "pointer", transition: "background .25s" }}
+                          style={{ flex: "none", position: "relative", width: "52px", height: "30px", borderRadius: "999px", border: 0, padding: 0, background: on ? "#2f6b5a" : "#e6e0d3", cursor: "pointer", transition: "background .25s" }}
                         >
-                          <span style={{ position: "absolute", top: "3px", left: on ? "25px" : "3px", width: "24px", height: "24px", borderRadius: "50%", background: "#fff", boxShadow: "0 2px 6px rgba(15,23,42,.25)", transition: "left .25s cubic-bezier(.65,0,.35,1)" }} />
+                          <span style={{ position: "absolute", top: "3px", left: on ? "25px" : "3px", width: "24px", height: "24px", borderRadius: "50%", background: "#fff", boxShadow: "0 2px 6px rgba(52,59,55,.25)", transition: "left .25s cubic-bezier(.65,0,.35,1)" }} />
                         </button>
                       )}
                     </div>
-                    <p style={{ margin: "26px 0 0", fontSize: "17px", lineHeight: 1.5, color: "#64748b" }}>{r.desc}</p>
+                    <p style={{ margin: "26px 0 0", fontSize: "17px", lineHeight: 1.5, color: "#5f6862" }}>{r.desc}</p>
                   </div>
                 </div>
               );
@@ -154,10 +154,10 @@ function CookieDialog({ onClose, onSaved }: Omit<Props, "open">) {
           </div>
         </div>
 
-        <div className="cookie-foot" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "16px 24px", padding: "36px 36px 36px 36px", background: "#f8fafc" }}>
-          <button type="button" onClick={() => save(false, false, "Only essential cookies are on.")} className="cookie-link" style={{ border: 0, background: "none", padding: "8px 0", font: "inherit", fontSize: "18px", fontWeight: 700, color: "#64748b", cursor: "pointer" }}>Reject All</button>
-          <button type="button" onClick={() => save(true, true, "All cookies accepted. Thank you!")} className="cookie-link" style={{ border: 0, background: "none", padding: "8px 0", font: "inherit", fontSize: "18px", fontWeight: 700, color: "#059669", cursor: "pointer" }}>Accept All</button>
-          <button type="button" onClick={() => save(analytics, marketing, "Cookie preferences saved.")} className="btn" style={{ marginLeft: "auto", display: "inline-flex", alignItems: "center", gap: "14px", border: 0, borderRadius: "999px", background: "#064e3b", color: "#fff", font: "inherit", fontSize: "18px", fontWeight: 700, padding: "18px 36px", cursor: "pointer" }}>
+        <div className="cookie-foot" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "16px 24px", padding: "36px 36px 36px 36px", background: "#faf7f1" }}>
+          <button type="button" onClick={() => save(false, false, "Only essential cookies are on.")} className="cookie-link" style={{ border: 0, background: "none", padding: "8px 0", font: "inherit", fontSize: "18px", fontWeight: 700, color: "#5f6862", cursor: "pointer" }}>Reject All</button>
+          <button type="button" onClick={() => save(true, true, "All cookies accepted. Thank you!")} className="cookie-link" style={{ border: 0, background: "none", padding: "8px 0", font: "inherit", fontSize: "18px", fontWeight: 700, color: "#2f6b5a", cursor: "pointer" }}>Accept All</button>
+          <button type="button" onClick={() => save(analytics, marketing, "Cookie preferences saved.")} className="btn" style={{ marginLeft: "auto", display: "inline-flex", alignItems: "center", gap: "14px", border: 0, borderRadius: "999px", background: "#173f35", color: "#fff", font: "inherit", fontSize: "18px", fontWeight: 700, padding: "18px 36px", cursor: "pointer" }}>
             Save Preferences
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
           </button>

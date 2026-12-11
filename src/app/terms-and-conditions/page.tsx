@@ -187,7 +187,7 @@ export default function Page() {
     <LegalPage
       path="/terms-and-conditions"
       eyebrow="LEGAL"
-      title={<>Terms &amp; <span style={{ color: "#6ee7b7" }}>Conditions</span></>}
+      title={<>Terms &amp; <span style={{ color: "#d99a78" }}>Conditions</span></>}
       intro="The ground rules for using GreenLane Paw: bookings, Paw AI, the Pet Shop and how we treat you as a pet parent."
       updated="7 December 2026"
       sections={sections}

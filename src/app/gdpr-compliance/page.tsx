@@ -109,7 +109,7 @@ export default function Page() {
     <LegalPage
       path="/gdpr-compliance"
       eyebrow="DATA PROTECTION"
-      title={<>GDPR <span style={{ color: "#6ee7b7" }}>Compliance</span></>}
+      title={<>GDPR <span style={{ color: "#d99a78" }}>Compliance</span></>}
       intro="Wherever you are, your data stays yours. Here is how we meet the EU's General Data Protection Regulation for pet parents in Europe."
       updated="7 December 2026"
       sections={sections}
