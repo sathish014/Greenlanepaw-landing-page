@@ -22,7 +22,7 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "GreenLane Paw — Your Pet's Health, Smarter with AI",
+  title: "Zuno PetCare — Your Pet's Health, Smarter with AI",
   description: "A smarter way to manage your pet's care, all in one connected platform.",
 };
 

@@ -2,14 +2,15 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import CookieSettingsButton from "./CookieSettingsButton";
+import ZunoLogo from "@/components/ZunoLogo";
 
 export type LegalSection = { id: string; title: string; content: ReactNode };
 
 export const COMPANY = {
-  brand: "GreenLane Paw",
+  brand: "Zuno PetCare",
   email: "hello@greenlanepaw.com",
   phone: "+91 98765 43210",
-  address: "GreenLane Paw Care Hub, Indiranagar, Bengaluru, Karnataka, India",
+  address: "Zuno PetCare Care Hub, Indiranagar, Bengaluru, Karnataka, India",
 };
 
 export const LEGAL_PAGES = [
@@ -47,8 +48,8 @@ export default function LegalPage({ path, eyebrow, title, intro, updated, sectio
       {/* Header */}
       <header style={{ background: "#fff", borderBottom: "1px solid #e6e0d3" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "18px 20px", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "16px 28px" }}>
-          <Link href="/" aria-label="GreenLane Paw home" style={{ display: "flex" }}>
-            <img src="/assets/greenlane-wordmark.png" alt="GreenLane Paw" style={{ display: "block", height: "26px", width: "auto" }} />
+          <Link href="/" aria-label="Zuno PetCare home" style={{ display: "flex" }}>
+            <ZunoLogo tone="dark" size={30} />
           </Link>
           <nav aria-label="Legal" className="main-nav" style={{ display: "flex", flexWrap: "wrap", gap: "4px 24px", fontSize: "15px" }}>
             {LEGAL_PAGES.map((p) => (
@@ -135,7 +136,7 @@ export default function LegalPage({ path, eyebrow, title, intro, updated, sectio
       {/* Footer */}
       <footer style={{ background: "#fff", borderTop: "1px solid #e6e0d3" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "24px 20px", display: "flex", flexWrap: "wrap", gap: "12px 24px", alignItems: "center", justifyContent: "space-between", fontSize: "14px", color: "#5f6862" }}>
-          <span>© 2026 GreenLane Paw. All rights reserved.</span>
+          <span>© 2026 Zuno PetCare. All rights reserved.</span>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 20px" }}>
             {LEGAL_PAGES.map((p) => (
               <Link key={p.href} href={p.href} style={{ color: "#4a524d" }}>{p.label}</Link>
