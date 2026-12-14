@@ -102,7 +102,7 @@ function CookieDialog({ onClose, onSaved }: Omit<Props, "open">) {
           </span>
           <div className="ckd-titles">
             <h2 id="cookie-title">Cookie Settings</h2>
-            <p id="cookie-desc">Choose which cookies GreenLane Paw can use. You can change this any time.</p>
+            <p id="cookie-desc">Choose which cookies Zuno PetCare can use. You can change this any time.</p>
           </div>
           <button type="button" onClick={onClose} aria-label="Close cookie settings" className="ckd-close">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>

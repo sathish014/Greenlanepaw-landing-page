@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import LegalPage, { COMPANY, Fill, type LegalSection } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | GreenLane Paw",
-  description: "How GreenLane Paw collects, uses and protects your personal data and your pet's health records.",
+  title: "Privacy Policy | Zuno PetCare",
+  description: "How Zuno PetCare collects, uses and protects your personal data and your pet's health records.",
 };
 
 const sections: LegalSection[] = [
@@ -12,7 +12,7 @@ const sections: LegalSection[] = [
     title: "Who We Are",
     content: (
       <p>
-        GreenLane Paw is operated by <Fill>Company legal name</Fill>, <Fill>Registered office address</Fill>{" "}
+        Zuno PetCare is operated by <Fill>Company legal name</Fill>, <Fill>Registered office address</Fill>{" "}
         (&ldquo;we&rdquo;, &ldquo;us&rdquo;). We are the Data Fiduciary for the personal data described in this policy under
         India&apos;s Digital Personal Data Protection Act, 2023 (&ldquo;DPDP Act&rdquo;). This policy explains what we collect,
         why, and the choices you have.
@@ -23,7 +23,7 @@ const sections: LegalSection[] = [
     id: "scope",
     title: "What This Policy Covers",
     content: (
-      <p>This policy applies to the GreenLane Paw website, app, Paw AI, bookings and the Pet Shop. Care Partners (vets, groomers, trainers and others) you book through us may also handle your data under their own policies when they provide their service.</p>
+      <p>This policy applies to the Zuno PetCare website, app, Paw AI, bookings and the Pet Shop. Care Partners (vets, groomers, trainers and others) you book through us may also handle your data under their own policies when they provide their service.</p>
     ),
   },
   {
@@ -152,7 +152,7 @@ const sections: LegalSection[] = [
   {
     id: "changes",
     title: "Changes to This Policy",
-    content: <p>We may update this policy as GreenLane Paw grows. We will post the new version here with a new &ldquo;Last updated&rdquo; date, and tell you directly about important changes.</p>,
+    content: <p>We may update this policy as Zuno PetCare grows. We will post the new version here with a new &ldquo;Last updated&rdquo; date, and tell you directly about important changes.</p>,
   },
   {
     id: "contact",

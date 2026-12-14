@@ -53,7 +53,7 @@ export default function CookieBanner() {
           <div className="ck-text">
             <h2>We use cookies</h2>
             <p>
-              Essential cookies keep GreenLane Paw working. With your OK we also use analytics and marketing cookies to
+              Essential cookies keep Zuno PetCare working. With your OK we also use analytics and marketing cookies to
               improve the site and show relevant offers. Read our <Link href="/privacy-policy#cookies">Cookie Policy</Link>.
             </p>
           </div>
