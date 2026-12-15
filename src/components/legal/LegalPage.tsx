@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element -- plain <img> matches the rest of the site */
 import Link from "next/link";
 import type { ReactNode } from "react";
 import CookieSettingsButton from "./CookieSettingsButton";
@@ -74,7 +73,7 @@ export default function LegalPage({ path, eyebrow, title, intro, updated, sectio
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" /></svg>
             {eyebrow}
           </div>
-          <h1 style={{ fontFamily: "var(--font-outfit), sans-serif", fontWeight: 800, fontSize: "clamp(36px, 5vw, 60px)", lineHeight: 1.05, letterSpacing: "-.02em", color: "#fff", margin: "20px 0 16px", animation: "fadeUp .7s ease both" }}>{title}</h1>
+          <h1 style={{ fontFamily: "var(--font-inter), sans-serif", fontWeight: 800, fontSize: "clamp(36px, 5vw, 60px)", lineHeight: 1.05, letterSpacing: "-.02em", color: "#fff", margin: "20px 0 16px", animation: "fadeUp .7s ease both" }}>{title}</h1>
           <p style={{ maxWidth: "720px", margin: 0, fontSize: "18px", lineHeight: 1.6, color: "#dfe7db", animation: "fadeUp .7s .1s ease both" }}>{intro}</p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "26px", animation: "fadeUp .7s .2s ease both" }}>
             <span style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(255,255,255,.1)", color: "#fff", fontSize: "14px", fontWeight: 600, padding: "8px 14px", borderRadius: "999px" }}>
@@ -98,7 +97,7 @@ export default function LegalPage({ path, eyebrow, title, intro, updated, sectio
               {sections.map((s, i) => (
                 <li key={s.id}>
                   <a href={`#${s.id}`} className="legal-toc-link">
-                    <span style={{ fontFamily: "var(--font-outfit), sans-serif", fontWeight: 700, color: "#1f6a52", minWidth: "24px" }}>{String(i + 1).padStart(2, "0")}</span>
+                    <span style={{ fontFamily: "var(--font-inter), sans-serif", fontWeight: 700, color: "#1f6a52", minWidth: "24px" }}>{String(i + 1).padStart(2, "0")}</span>
                     {s.title}
                   </a>
                 </li>
@@ -109,7 +108,7 @@ export default function LegalPage({ path, eyebrow, title, intro, updated, sectio
           <article className="legal-article" style={{ background: "#fff", border: "1px solid #e6e0d3", borderRadius: "28px", padding: "12px 40px", minWidth: 0 }}>
             {sections.map((s, i) => (
               <section key={s.id} id={s.id} className="legal-section" style={{ padding: "32px 0", borderTop: i ? "1px solid #efeadf" : "none", scrollMarginTop: "24px" }}>
-                <h2 style={{ display: "flex", alignItems: "baseline", gap: "14px", margin: "0 0 14px", fontFamily: "var(--font-outfit), sans-serif", fontWeight: 700, fontSize: "24px", color: "#343b37" }}>
+                <h2 style={{ display: "flex", alignItems: "baseline", gap: "14px", margin: "0 0 14px", fontFamily: "var(--font-inter), sans-serif", fontWeight: 700, fontSize: "24px", color: "#343b37" }}>
                   <span style={{ fontWeight: 800, fontSize: "15px", color: "#1f6a52", background: "#eef2ec", padding: "4px 10px", borderRadius: "999px" }}>{String(i + 1).padStart(2, "0")}</span>
                   {s.title}
                 </h2>
@@ -123,7 +122,7 @@ export default function LegalPage({ path, eyebrow, title, intro, updated, sectio
         <div className="paw-art" style={{ position: "relative", overflow: "hidden", marginTop: "40px", background: "#114f3c", borderRadius: "28px", padding: "36px", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "24px", color: "#fff" }}>
           <Paw size={150} fill="#114f3c" style={{ position: "absolute", right: "28%", bottom: "-50px", animation: "drift 9s ease-in-out infinite" }} />
           <div style={{ position: "relative", flex: "1 1 360px", minWidth: 0 }}>
-            <h2 style={{ margin: "0 0 8px", fontFamily: "var(--font-outfit), sans-serif", fontWeight: 800, fontSize: "28px" }}>Questions about this page?</h2>
+            <h2 style={{ margin: "0 0 8px", fontFamily: "var(--font-inter), sans-serif", fontWeight: 800, fontSize: "28px" }}>Questions about this page?</h2>
             <p style={{ margin: 0, fontSize: "16px", lineHeight: 1.6, color: "#dfe7db" }}>Our team is here to help with anything about your data, your rights or these terms.</p>
           </div>
           <div style={{ position: "relative", display: "flex", flexWrap: "wrap", gap: "12px" }}>

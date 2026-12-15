@@ -17,7 +17,7 @@ export default function ZunoLogo({ tone = "light", size = 30 }: { tone?: "light"
           <circle cx="18.5" cy="10" r="2.2" />
         </svg>
       </span>
-      <span style={{ fontFamily: "var(--font-outfit), sans-serif", fontSize: `${Math.round(size * 0.8)}px`, letterSpacing: "-0.01em", whiteSpace: "nowrap" }}>
+      <span style={{ fontFamily: "var(--font-inter), sans-serif", fontSize: `${Math.round(size * 0.8)}px`, letterSpacing: "-0.01em", whiteSpace: "nowrap" }}>
         <span style={{ fontWeight: 800, color: main }}>Zuno</span>
         <span style={{ fontWeight: 500, color: accent, marginLeft: `${Math.round(size * 0.14)}px` }}>PetCare</span>
       </span>
