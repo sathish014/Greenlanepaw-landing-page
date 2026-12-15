@@ -231,7 +231,7 @@ select.bk-input{appearance:none;padding-right:40px;cursor:pointer;background-ima
 .lift:hover .card-more svg,.svc-card:hover .svc-more svg{transform:translateX(4px)}
 
 /* Hero: on narrow screens the columns stack, so nothing should stick */
-@media (max-width:1180px){.hero-right{position:static!important;align-self:stretch!important}}
+@media (max-width:1180px){.hero-right{position:static!important;align-self:stretch!important;order:-1}}
 @media (max-width:640px){.hero-cards,.hero-quick,.hero-note{margin-left:0!important}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .q-box{min-height:0}
@@ -425,3 +425,4 @@ select.bk-input{appearance:none;padding-right:40px;cursor:pointer;background-ima
 .to-top:hover{background:#1f6a52}
 .to-top:focus-visible{outline:3px solid #d99a78;outline-offset:3px}
 @media (max-width:600px){.to-top{right:16px;bottom:16px;width:44px;height:44px}}
+@media (min-width:1000px){.one-line{white-space:nowrap}}
