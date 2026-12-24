@@ -67,7 +67,7 @@ const sections: LegalSection[] = [
     content: (
       <>
         <div className="legal-box">
-          <p><strong>Paw AI gives general information, not a diagnosis or treatment.</strong> It does not replace an examination by a licensed veterinarian. In an emergency, contact a vet or our 24/7 Vet Helpline ({COMPANY.phone}) immediately.</p>
+          <p><strong>Paw AI gives general information, not a diagnosis or treatment.</strong> It does not replace an examination by a licensed veterinarian. For urgent or emergency situations, contact a veterinary clinic or emergency veterinary service directly.</p>
         </div>
         <p>Paw AI&apos;s suggestions are based on the information in your pet&apos;s profile and may be incomplete or inaccurate. Medical decisions are always made by a qualified veterinarian.</p>
       </>
@@ -175,7 +175,7 @@ const sections: LegalSection[] = [
     title: "Contact",
     content: (
       <p>
-        Questions about these Terms? Email <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>, call {COMPANY.phone}, visit us at {COMPANY.address}, or use the{" "}
+        Questions about these Terms? Email <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a> or use the{" "}
         <Link href="/#contact">contact section</Link> on our homepage. See also our <Link href="/privacy-policy">Privacy Policy</Link>.
       </p>
     ),

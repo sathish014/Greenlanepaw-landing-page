@@ -8,8 +8,8 @@ export type LegalSection = { id: string; title: string; content: ReactNode };
 export const COMPANY = {
   brand: "Zuno PetCare",
   email: "hello@greenlanepaw.com",
-  phone: "+91 98765 43210",
-  address: "Zuno PetCare Care Hub, Indiranagar, Bengaluru, Karnataka, India",
+  phone: "Coming soon",
+  address: "Coming soon",
 };
 
 export const LEGAL_PAGES = [
@@ -127,7 +127,6 @@ export default function LegalPage({ path, eyebrow, title, intro, updated, sectio
           </div>
           <div style={{ position: "relative", display: "flex", flexWrap: "wrap", gap: "12px" }}>
             <a href={`mailto:${COMPANY.email}`} className="btn" style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "#fff", color: "#114f3c", fontWeight: 700, fontSize: "15px", padding: "14px 22px", borderRadius: "999px" }}>{COMPANY.email}</a>
-            <a href={`tel:${COMPANY.phone.replace(/\s/g, "")}`} className="btn" style={{ display: "inline-flex", alignItems: "center", gap: "8px", color: "#fff", fontWeight: 600, fontSize: "15px", padding: "13px 22px", borderRadius: "999px", border: "1.5px solid #a8b9a1" }}>{COMPANY.phone}</a>
           </div>
         </div>
       </main>
