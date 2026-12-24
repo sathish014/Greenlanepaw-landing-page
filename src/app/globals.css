@@ -406,7 +406,7 @@ select.bk-input{appearance:none;padding-right:40px;cursor:pointer;background-ima
 .one-line{width:max-content;max-width:min(1180px,calc(100vw - 40px));margin-left:50%!important;transform:translateX(-50%)}
 
 /* Header: same green fade as the hero pet card overlay, with light text */
-.site-header-bar,.site-header-bar.is-scrolled{background:linear-gradient(90deg,#0d3b2d 0%,#114f3c 45%,#4c7f68 100%);border-bottom-color:rgba(255,255,255,.08)}
+.site-header-bar,.site-header-bar.is-scrolled{background:#0e7f59;border-bottom-color:rgba(255,255,255,.08)}
 .site-header-bar .main-nav:not(.is-open) .nav-link{color:#d7e4dc}
 .site-header-bar .main-nav:not(.is-open) .nav-link:hover,.site-header-bar .main-nav:not(.is-open) .nav-link:focus-visible{color:#fff}
 .site-header-bar .main-nav:not(.is-open) .nav-link.is-active{color:#f6e0ae}

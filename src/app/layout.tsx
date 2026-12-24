@@ -11,7 +11,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Zuno PetCare — Your Pet's Health, Smarter with AI",
-  description: "A smarter way to manage your pet's care, all in one connected platform.",
+  description: "A smarter way to care for your pet, all in one connected platform.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
