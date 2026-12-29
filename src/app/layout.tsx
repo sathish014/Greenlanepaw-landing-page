@@ -10,8 +10,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Zuno PetCare — Your Pet's Health, Smarter with AI",
-  description: "A smarter way to care for your pet, all in one connected platform.",
+  title: "Zuno PetCare | AI-Powered Pet Care & Veterinary Services",
+  description: "Discover Zuno PetCare, an AI-powered connected pet-care platform. Organise your pet's information, explore veterinary services, get AI assistance and discover participating pet-care providers.",
+  keywords: [
+    "AI-powered pet care platform",
+    "Online pet care platform",
+    "Pet health management",
+    "AI pet care assistant",
+    "Veterinary services online",
+    "Pet profile management",
+    "Pet grooming services",
+    "Pet boarding services",
+    "Pet care marketplace",
+    "Pet health information",
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
