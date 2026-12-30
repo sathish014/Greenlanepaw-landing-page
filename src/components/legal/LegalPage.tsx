@@ -2,14 +2,15 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import CookieSettingsButton from "./CookieSettingsButton";
 import ZunoLogo from "@/components/ZunoLogo";
+import en from "@/lib/i18n/en";
 
 export type LegalSection = { id: string; title: string; content: ReactNode };
 
 export const COMPANY = {
   brand: "Zuno PetCare",
   email: "hello@greenlanepaw.com",
-  phone: "Coming soon",
-  address: "Coming soon",
+  phone: "+91 81970 17799",
+  address: "No. 66/19, 8th Street, Gopalapuram, Gandhinagar, Vellore - 632 006, Tamil Nadu, India",
 };
 
 export const LEGAL_PAGES = [
@@ -139,7 +140,7 @@ export default function LegalPage({ path, eyebrow, title, intro, updated, sectio
             {LEGAL_PAGES.map((p) => (
               <Link key={p.href} href={p.href} style={{ color: "#4a524d" }}>{p.label}</Link>
             ))}
-            <CookieSettingsButton className="legal-footer-btn" />
+            <CookieSettingsButton className="legal-footer-btn" t={en.cookies} />
           </div>
         </div>
       </footer>
