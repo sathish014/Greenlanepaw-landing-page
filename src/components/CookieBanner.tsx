@@ -2,11 +2,12 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import type { Dict } from "@/lib/i18n";
 import CookieSettings, { COOKIE_EVENT, readCookiePrefs, writeCookiePrefs } from "@/components/CookieSettings";
 
 // First-visit cookie notice. Shows until the visitor accepts, rejects or saves their own choice
 // (stored by CookieSettings in localStorage), then never again on this browser.
-export default function CookieBanner() {
+export default function CookieBanner({ t }: { t: Dict["cookies"] }) {
   const [show, setShow] = useState(false);
   const [leaving, setLeaving] = useState(false);
   const [custom, setCustom] = useState(false);
@@ -16,7 +17,8 @@ export default function CookieBanner() {
     const t = window.setTimeout(() => {
       if (!readCookiePrefs()) setShow(true);
     }, 900);
-    const onSaved = () => setLeaving(true);
+    // Without animations there is no "animation end" to wait for, so hide it at once.
+    const onSaved = () => (window.matchMedia("(prefers-reduced-motion: reduce)").matches ? setShow(false) : setLeaving(true));
     window.addEventListener(COOKIE_EVENT, onSaved);
     return () => {
       clearTimeout(t);
@@ -32,7 +34,7 @@ export default function CookieBanner() {
         <section
           className={leaving ? "ck-banner is-leaving" : "ck-banner"}
           role="region"
-          aria-label="Cookie consent"
+          aria-label={t.label}
           onAnimationEnd={() => leaving && setShow(false)}
         >
           <div className="ck-art" aria-hidden="true">
@@ -51,20 +53,19 @@ export default function CookieBanner() {
             </svg>
           </div>
           <div className="ck-text">
-            <h2>We use cookies</h2>
+            <h2>{t.h}</h2>
             <p>
-              Essential cookies keep Zuno PetCare working. With your OK we also use analytics and marketing cookies to
-              improve the site and show relevant offers. Read our <Link href="/privacy-policy#cookies">Cookie Policy</Link>.
+              {t.p} <Link href="/privacy-policy#cookies">{t.policy}</Link>.
             </p>
           </div>
           <div className="ck-actions">
-            <button type="button" className="ck-btn ck-btn--ghost" onClick={() => setCustom(true)}>Customise</button>
-            <button type="button" className="ck-btn ck-btn--outline" onClick={() => writeCookiePrefs(false, false)}>Reject all</button>
-            <button type="button" className="ck-btn ck-btn--solid" onClick={() => writeCookiePrefs(true, true)}>Accept all</button>
+            <button type="button" className="ck-btn ck-btn--ghost" onClick={() => setCustom(true)}>{t.customise}</button>
+            <button type="button" className="ck-btn ck-btn--outline" onClick={() => writeCookiePrefs(false, false)}>{t.reject}</button>
+            <button type="button" className="ck-btn ck-btn--solid" onClick={() => writeCookiePrefs(true, true)}>{t.accept}</button>
           </div>
         </section>
       )}
-      <CookieSettings open={custom} onClose={() => setCustom(false)} />
+      <CookieSettings t={t} open={custom} onClose={() => setCustom(false)} />
     </>
   );
 }
